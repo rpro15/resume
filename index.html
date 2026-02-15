@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Junior — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <header>
+    <nav aria-label="Language">
+      <div id="lang-switcher" class="lang-switcher" role="group" aria-label="Language selection">
+        <!-- Populated by JS -->
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="tabs-wrapper" role="region" aria-label="Resume sections">
+      <div role="tablist" class="tablist" aria-label="Resume sections">
+        <button type="button" role="tab" id="tab-about" aria-selected="true" aria-controls="panel-about" tabindex="0" data-tab="about">About</button>
+        <button type="button" role="tab" id="tab-experience" aria-selected="false" aria-controls="panel-experience" tabindex="-1" data-tab="experience">Experience</button>
+        <button type="button" role="tab" id="tab-skills" aria-selected="false" aria-controls="panel-skills" tabindex="-1" data-tab="skills">Skills</button>
+        <button type="button" role="tab" id="tab-contact" aria-selected="false" aria-controls="panel-contact" tabindex="-1" data-tab="contact">Contact</button>
+      </div>
+
+      <div id="panel-about" role="tabpanel" aria-labelledby="tab-about" class="tabpanel">
+        <div id="content-about"><!-- Populated by JS --></div>
+      </div>
+      <div id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" class="tabpanel" hidden>
+        <div id="content-experience"><!-- Populated by JS --></div>
+      </div>
+      <div id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" class="tabpanel" hidden>
+        <div id="content-skills"><!-- Populated by JS --></div>
+      </div>
+      <div id="panel-contact" role="tabpanel" aria-labelledby="tab-contact" class="tabpanel" hidden>
+        <div id="content-contact"><!-- Populated by JS --></div>
+      </div>
+    </div>
+
+    <div class="cta-bar">
+      <a href="mailto:contact@example.com" class="btn btn-cta" id="cta-contact">Contact</a>
+      <a href="assets/resume.pdf" download class="btn btn-cta" id="cta-download">Download PDF</a>
+      <button type="button" class="btn btn-cta" id="cta-print">Print</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

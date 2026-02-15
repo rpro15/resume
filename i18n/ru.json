@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "DevOps Junior — Алекс Чен",
+    "lang": "ru"
+  },
+  "about": {
+    "name": "Алекс Чен",
+    "title": "DevOps Junior",
+    "bio": "Начинающий DevOps-инженер с практическим опытом в Linux, Docker и CI/CD. Увлекаюсь автоматизацией и инфраструктурой как кодом. Быстро обучаюсь, хорошо решаю задачи."
+  },
+  "experience": [
+    {
+      "company": "Tech Startup Inc",
+      "role": "Интерн технической поддержки",
+      "period": "2023 – н.в.",
+      "description": "Поддержка Linux-серверов, написание скриптов для бэкапов, помощь с развёртываниями Docker и GitHub Actions."
+    },
+    {
+      "company": "Open Source проект",
+      "role": "Контрибьютор",
+      "period": "2022 – 2023",
+      "description": "Работа над документацией и мелкими исправлениями; изучение Git-воркфлоу и настройки CI-пайплайнов."
+    }
+  ],
+  "skills": [
+    { "category": "Инфраструктура", "items": ["Linux", "Docker", "Bash", "Git"] },
+    { "category": "CI/CD", "items": ["GitHub Actions", "GitLab CI"] },
+    { "category": "Облако и инструменты", "items": ["Основы AWS", "Terraform (изучаю)", "Ansible (изучаю)"] }
+  ],
+  "education": [
+    {
+      "institution": "Государственный университет",
+      "degree": "Бакалавр информатики",
+      "period": "2019 – 2023"
+    }
+  ],
+  "contact": {
+    "email": "alex.chen@example.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/example" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/example" }
+    ]
+  },
+  "tabs": {
+    "about": "Обо мне",
+    "experience": "Опыт",
+    "skills": "Навыки",
+    "contact": "Контакты"
+  },
+  "cta": {
+    "contact": "Связаться",
+    "downloadPdf": "Скачать PDF",
+    "print": "Печать"
+  }
+}

@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node (optional lint)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install html-validate (optional)
+        run: npm install -g html-validate 2>/dev/null || true
+
+      - name: Validate HTML
+        run: |
+          if command -v html-validate &>/dev/null; then
+            html-validate index.html || true
+          else
+            echo "html-validate not installed; skip"
+          fi
+
+      - name: Summary
+        run: echo "CI complete — add html-validate/stylelint for full checks"

@@ -1,0 +1,27 @@
+/* Print-friendly: hide nav, tabs; show active tab content only */
+@media print {
+  header,
+  .tablist,
+  .lang-switcher,
+  .cta-bar,
+  footer {
+    display: none !important;
+  }
+
+  .tabpanel:not([hidden]) {
+    display: block !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  a {
+    color: black;
+  }
+
+  .job, .skill-category {
+    break-inside: avoid;
+  }
+}

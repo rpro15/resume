@@ -1,0 +1,77 @@
+/* Tab panels — layout and visibility */
+.tabs-wrapper {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.tablist [role="tab"] {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-muted);
+  background: var(--color-bg);
+  cursor: pointer;
+  font-size: var(--font-size-base);
+}
+
+.tablist [role="tab"][aria-selected="true"] {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+.tabpanel {
+  padding: var(--space-md) 0;
+}
+
+.tabpanel h2 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-md);
+}
+
+.job, .skill-category {
+  margin-bottom: var(--space-lg);
+}
+
+.period {
+  color: var(--color-muted);
+  font-size: var(--font-size-base);
+}
+
+.contact-links {
+  list-style: none;
+}
+
+.contact-links li {
+  margin-bottom: var(--space-sm);
+}
+
+@media (min-width: 480px) {
+  .tablist {
+    gap: var(--space-sm);
+  }
+}
+
+@media (min-width: 768px) {
+  main {
+    padding: var(--space-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .tabs-wrapper {
+    max-width: 56rem;
+  }
+}
+
+.cta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}

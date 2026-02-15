@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "DevOps Junior — Alex Chen",
+    "lang": "en"
+  },
+  "about": {
+    "name": "Alex Chen",
+    "title": "DevOps Junior",
+    "bio": "Aspiring DevOps engineer with hands-on experience in Linux, Docker, and CI/CD. Passionate about automation and infrastructure as code. Quick learner with strong problem-solving skills."
+  },
+  "experience": [
+    {
+      "company": "Tech Startup Inc",
+      "role": "IT Support Intern",
+      "period": "2023 – Present",
+      "description": "Maintained Linux servers, wrote shell scripts for backups, assisted with Docker deployments and GitHub Actions workflows."
+    },
+    {
+      "company": "Open Source Project",
+      "role": "Contributor",
+      "period": "2022 – 2023",
+      "description": "Contributed documentation and small fixes; learned Git workflows and CI pipeline configuration."
+    }
+  ],
+  "skills": [
+    { "category": "Infrastructure", "items": ["Linux", "Docker", "Bash", "Git"] },
+    { "category": "CI/CD", "items": ["GitHub Actions", "GitLab CI"] },
+    { "category": "Cloud & Tools", "items": ["AWS basics", "Terraform (learning)", "Ansible (learning)"] }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "period": "2019 – 2023"
+    }
+  ],
+  "contact": {
+    "email": "alex.chen@example.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/example" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/example" }
+    ]
+  },
+  "tabs": {
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "cta": {
+    "contact": "Contact",
+    "downloadPdf": "Download PDF",
+    "print": "Print"
+  }
+}
